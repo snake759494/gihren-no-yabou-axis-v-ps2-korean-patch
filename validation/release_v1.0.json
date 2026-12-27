@@ -1,0 +1,30 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-27",
+ "game": "Kidou Senshi Gundam - Gihren no Yabou - Axis no Kyoui V (Japan) / SLPS-25914 / PS2",
+ "assets": [
+  "Gihren_no_Yabou_Axis_no_Kyoui_V_PS2_KO_v1.0.xdelta",
+  "SLPS-25914_0265B5C3.pnach",
+  "SLPS-25914_E16AF6EF.pnach"
+ ],
+ "xdelta_options": "xdelta3 -e -0 -S none (no compression)",
+ "crc": "0265B5C3",
+ "src": {
+  "name": "Kidou Senshi Gundam - Gihren no Yabou - Axis no Kyoui V (Japan).iso",
+  "size": 1843331072,
+  "md5": "cdff4537b7245bfa42b0bb77896539cf",
+  "sha256": "ca48ceb49e560551405c776083d8134e7d3e8da355dd23fbdbd31637d4ac976e"
+ },
+ "out": {
+  "name": "기렌의 야망 액시즈의 위협 V (한글).iso",
+  "size": 1843331072,
+  "md5": "4fd49d813c070dda7143787735fa7ffe",
+  "sha256": "c262b5c8547945d6dd5082e5932024fab681980afc8e0916616c8752853ddb03"
+ },
+ "patch": {
+  "name": "Gihren_no_Yabou_Axis_no_Kyoui_V_PS2_KO_v1.0.xdelta",
+  "size": 679497798,
+  "md5": "d84c1687f279da141e51b7664e831a4f",
+  "sha256": "07f1ae5ed451e286b59f69e6d31983899449e4e3b3a2eaae60582d229f8493b4"
+ }
+}
